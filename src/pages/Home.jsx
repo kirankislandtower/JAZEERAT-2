@@ -5,6 +5,7 @@ import {
   ArrowUpRight, ArrowRight, MapPin, ExternalLink,
 } from 'lucide-react'
 import SEO from '../components/SEO'
+import { slugify } from '../lib/slugify'
 import { PAGE_SEO } from '../data/seo'
 import SlidingHero from '../components/SlidingHero'
 import Cutline from '../components/Cutline'
@@ -145,7 +146,7 @@ function ProjectCard({ proj, i, active, onClick }) {
 
             {/* animated CTA row */}
             <NavLink
-              to="/projects"
+              to={`/projects/${slugify(proj.title)}`}
               className={`mt-5 flex items-center gap-2 text-xs font-mono uppercase tracking-widest transition-colors text-white hover:text-white/80 w-fit`}
             >
               <span>View Project</span>

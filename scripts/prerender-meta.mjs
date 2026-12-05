@@ -205,6 +205,7 @@ const staticExtras = {
     ),
   '/': () =>
     section('Services', list(SERVICES.map((s) => link(`/services/${s.slug}`, s.title)))) +
+    section('Recent projects', list(projects.map((p) => `${link(`/projects/${p.slug}`, p.title)}, ${esc(p.location)}`))) +
     section('Latest articles', list(blogs.slice(0, 5).map((b) => link(`/blogs/${b.slug}`, b.title)))),
 }
 
@@ -243,7 +244,8 @@ const routes = [
         section('Capabilities', list((s.capabilities || []).map(esc))) +
         (s.details || []).map((d) => section(d.heading, `<p>${esc(d.body)}</p>`)).join('') +
         section('Frequently asked questions', (s.faqs || []).map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')) +
-        section('Related services', list(related)),
+        section('Related services', list(related)) +
+        section('Recent projects', list(projects.map((p) => `${link(`/projects/${p.slug}`, p.title)}, ${esc(p.location)}`))),
       priority: '0.8',
       changefreq: 'monthly',
     }
