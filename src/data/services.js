@@ -373,14 +373,14 @@ export const SERVICES = [
     icon: 'boxes',
     group: 'fabrication',
     title: 'Custom Steel Fabrication',
-    seoTitle: 'Custom Steel Fabrication in UAE | JAH Steel',
+    seoTitle: 'Custom Steel Fabrication & Skids in UAE | JAH Steel',
     metaDescription:
-      'Custom steel fabrication in the UAE: platforms, catwalks, staircases, tanks, hoppers, canopies and architectural metalwork built to your drawings.',
+      'Custom steel fabrication in the UAE: generator and pump skids, platforms, catwalks, staircases, tanks, canopies and architectural metalwork built to drawing.',
     h1: 'Custom Steel Fabrication in the UAE',
     label: 'Fabrication capabilities',
     desc: 'We provide customized steel fabrication solutions including tanks, platforms, architectural structures, and specialized metal works, delivering durable and precise solutions tailored to client requirements.',
     intro:
-      'Beyond standard frames, we build steelwork to your exact drawing: platforms and catwalks, staircases, storage tanks and hoppers, canopies and architectural features. We also build loading and MEP platforms, riser frames, handrails and ladders, industrial gratings, filter housings and skids for pumps and filter systems.',
+      'Beyond standard frames, we build steelwork to your exact drawing: platforms and catwalks, staircases, storage tanks and hoppers, canopies and architectural features. We also build loading and MEP platforms, riser frames, handrails and ladders, industrial gratings, filter housings, and generator, pump and filter skids built as complete heavy steel skid platforms.',
     spec: 'Bespoke steel solutions',
     video: '/assets/about-hero.mp4',
     poster: '/assets/assetsJazeerat/IMG_9087.webp',
@@ -391,6 +391,7 @@ export const SERVICES = [
       'Architectural Canopies & Facades',
       'Industrial Storage Tanks & Hoppers',
       'Custom Platforms & Catwalks',
+      'Generator, Pump & Filter Skids',
       'Complex Tubular Structures',
       'Stainless Steel & Aluminum Specialties',
     ],
@@ -401,12 +402,21 @@ export const SERVICES = [
     standards: 'AESS Custom Guidelines / AWS D1.1',
     details: [
       { heading: 'The kind of custom steelwork we build', body: 'Our custom work includes architectural steel staircases, handrails and balcony railings, access platforms and catwalks, cage ladders, canopies, roof trusses, loading platforms, cladding support structures and filter housings. Each piece is made to the client drawing, not picked from a catalogue.' },
+      { heading: 'Generator skids and heavy steel skid platforms', body: 'We fabricate generator, pump and filter skids as a full system, not just a base frame: the structural skid base, lifting lugs, drip trays, fuel tanks, access platforms and handrails, built to your drawing as one unit. Our largest skids measure 10 m × 6 m. Lifting points are tested by a third party before dispatch, and skids are painted in our workshop so they arrive ready to set in place.' },
       { heading: 'From design to installation', body: 'Our design and detailing team models the piece, the workshop fabricates and finishes it, and our own site team installs it. The site team can also produce mock-ups on site, which helps architects and clients approve a detail before the full quantity is made.' },
     ],
     faqs: [
       {
         q: 'Do you fabricate platforms and catwalks?',
         a: 'Yes. Loading platforms, MEP platforms, access platforms and catwalks are part of our custom fabrication work, detailed and fabricated in our Sharjah workshop.',
+      },
+      {
+        q: 'Do you fabricate generator skids?',
+        a: 'Yes. We build generator, pump and filter skids as a complete system: skid base frame, lifting lugs, drip trays, fuel tanks, platforms and handrails, fabricated to your drawing in our Sharjah workshop and painted before dispatch.',
+      },
+      {
+        q: 'How large can your steel skids be, and are the lifting points tested?',
+        a: 'Our largest skids measure 10 m × 6 m. Lifting points are tested by a third party before the skid leaves the workshop.',
       },
       {
         q: 'Can you make steel staircases and canopies?',
