@@ -28,7 +28,7 @@ export const PAGE_SEO = {
   '/services': {
     title: 'Steel Fabrication Services in Sharjah & Dubai | JAH Steel',
     description:
-      'Ten in-house services: estimation, design, Tekla detailing, CNC laser cutting, fabrication, welding & QC, galvanizing and erection across the UAE.',
+      'Ten services: estimation, design, Tekla detailing, CNC laser cutting, fabrication, welding & QC, painting and erection across the UAE.',
     h1: 'Steel Fabrication & Engineering Services in the UAE',
     image: '/assets/assetsJazeerat/IMG_9087.webp',
   },

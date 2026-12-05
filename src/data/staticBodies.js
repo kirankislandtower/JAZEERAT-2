@@ -116,7 +116,7 @@ export const STATIC_BODIES = {
         'Filter housings and skids for pumps and filter systems',
         'Sheet metal works',
         'General machining: lathe, milling, drilling, rolling, bending, pressing, shearing and CNC work',
-        'Hot-dip galvanizing, sandblasting and spray painting',
+        'Sandblasting and spray painting, with hot-dip galvanizing through partner plants',
       ],
     },
     {

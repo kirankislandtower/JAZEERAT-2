@@ -488,7 +488,7 @@ export const SERVICES = [
       'Sandblasting, industrial painting, protective coatings and hot-dip galvanizing that protect steel against corrosion in the Gulf climate.',
     h1: 'Steel Surface Finishing: Blasting, Painting & Galvanizing',
     label: 'Finishing capabilities',
-    desc: 'We provide professional surface protection solutions including industrial painting, protective coatings, and hot-dip galvanizing (HDG) to enhance durability, corrosion resistance, and long-term performance.',
+    desc: 'We provide professional surface protection including industrial painting and protective coatings, and arrange hot-dip galvanizing (HDG) through approved partner plants, to enhance durability, corrosion resistance and long-term performance.',
     intro:
       'Steel in the UAE faces strong UV, high humidity and coastal salt, so surface protection decides how long a structure lasts. We offer sandblasting and spray painting, and apply epoxy and polyurethane paint systems, or coordinate hot-dip galvanizing, then test film thickness and adhesion before dispatch.',
     spec: 'Protective coatings & HDG',
@@ -496,7 +496,7 @@ export const SERVICES = [
     poster: '/assets/assetsJazeerat/IMG_9079.webp',
     overviewHeading: 'Protection made for the Gulf climate.',
     overview:
-      'Steel in the MENA region faces extreme UV, high humidity, and coastal salinity. We apply rigorous surface preparation (up to SA 2.5) followed by multi-coat epoxy/polyurethane systems or Hot-Dip Galvanizing to protect the structure for a long service life.',
+      'Steel in the MENA region faces extreme UV, high humidity, and coastal salinity. We apply rigorous surface preparation (up to SA 2.5) followed by multi-coat epoxy/polyurethane systems, or arrange Hot-Dip Galvanizing through partner plants, to protect the structure for a long service life.',
     capabilities: [
       'Steel Shot Blasting (SA 2.5 / SA 3)',
       'Airless Spray Application of Epoxies & PU',
@@ -509,13 +509,13 @@ export const SERVICES = [
     ],
     standards: 'ISO 12944 / SSPC-SP10 / ASTM A123',
     details: [
-      { heading: 'Finishing before dispatch', body: 'We offer sandblasting and spray painting, and hot-dip galvanizing for steel that needs long-term corrosion protection. Finishing is done after fabrication and before dispatch, so steel reaches site protected and ready to install.' },
+      { heading: 'Finishing before dispatch', body: 'We carry out sandblasting and spray painting in our workshop, and arrange hot-dip galvanizing through approved partner plants for steel that needs long-term corrosion protection. Finishing is done after fabrication and before dispatch, so steel reaches site protected and ready to install.' },
       { heading: 'Working responsibly', body: 'Our environmental management system is certified to ISO 14001:2015. Waste from our processes is recycled where possible, and the rest is removed from the shop floor through periodic housekeeping and scrap removal programmes.' },
     ],
     faqs: [
       {
         q: 'Painting or galvanizing: which should I choose?',
-        a: 'Hot-dip galvanizing gives long-lasting corrosion protection for exposed and coastal steel. Multi-coat epoxy and polyurethane systems suit steel that needs a specific colour or finish. We apply the system your specification calls for.',
+        a: 'Hot-dip galvanizing gives long-lasting corrosion protection for exposed and coastal steel. Multi-coat epoxy and polyurethane systems suit steel that needs a specific colour or finish. We apply paint systems in our workshop and arrange galvanizing through partner plants, to match whatever your specification calls for.',
       },
       {
         q: 'What surface preparation do you apply before painting?',
@@ -523,7 +523,7 @@ export const SERVICES = [
       },
       {
         q: 'Do you offer hot-dip galvanizing?',
-        a: 'Yes. Hot-dip galvanizing is one of the finishing services we offer, alongside sandblasting and spray painting.',
+        a: 'Yes. We arrange hot-dip galvanizing through approved partner plants and handle the logistics, so your steel arrives galvanized and ready to install. Sandblasting and spray painting are done in our own workshop.',
       },
     ],
     related: ['welding-qc', 'delivery-installation'],
