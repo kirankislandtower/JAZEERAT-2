@@ -73,6 +73,13 @@ export const PAGE_SEO = {
     h1: 'Steel Fabrication Export from the UAE',
     image: '/assets/assetsJazeerat/mild-steel-fabrication-works.webp',
   },
+  '/steel-fabrication-sharjah': {
+    title: 'Steel Fabrication Company in Sharjah | JAH Steel',
+    description:
+      'Steel fabrication company in Sharjah with a 7,000 m² workshop in Al Sajaa. Structural steel, CNC laser cutting, plate rolling and erection. Quote in 24h.',
+    h1: 'Steel Fabrication Company in Sharjah',
+    image: '/assets/assetsJazeerat/mild-steel-fabrication-works.webp',
+  },
   '/steel-structure-erection-abu-dhabi': {
     title: 'Steel Structure Erection in Abu Dhabi | JAH Steel',
     description:

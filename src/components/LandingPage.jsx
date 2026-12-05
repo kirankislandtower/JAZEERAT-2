@@ -13,7 +13,7 @@ import { SERVICES } from '../data/services'
 import { LANDING_PAGES, ISLAND_TOWER, TRUST_POINTS, faqSchema } from '../data/landingPages'
 
 // Shared layout for the location / market landing pages
-// (/steel-fabrication-dubai, /steel-structure-erection-abu-dhabi,
+// (/steel-fabrication-sharjah, /steel-fabrication-dubai, /steel-structure-erection-abu-dhabi,
 // /steel-fabrication-export). All copy lives in src/data/landingPages.js so
 // the prerendered HTML (scripts/prerender-meta.mjs) carries the same text.
 

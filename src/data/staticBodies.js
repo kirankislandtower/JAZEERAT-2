@@ -156,6 +156,7 @@ export const STATIC_BODIES = {
         'We fabricate in our workshop in Sharjah and deliver and erect steel across the UAE and the MENA region.',
       ],
       links: [
+        ['/steel-fabrication-sharjah', 'Steel fabrication in Sharjah'],
         ['/steel-fabrication-dubai', 'Steel fabrication in Dubai'],
         ['/steel-structure-erection-abu-dhabi', 'Steel structure erection in Abu Dhabi'],
         ['/steel-fabrication-export', 'Steel fabrication export from the UAE'],

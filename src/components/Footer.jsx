@@ -17,6 +17,7 @@ const NAV = [
   ['Services', '/services'],
   ['Facilities', '/facilities'],
   ['Projects', '/projects'],
+  ['Steel Fabrication Sharjah', '/steel-fabrication-sharjah'],
   ['Steel Fabrication Dubai', '/steel-fabrication-dubai'],
   ['Steel Fabrication Export', '/steel-fabrication-export'],
   ['Steel Erection Abu Dhabi', '/steel-structure-erection-abu-dhabi'],

@@ -250,9 +250,9 @@ export const SERVICES = [
     icon: 'wrench',
     group: 'cutting',
     title: 'Plate Bending, Rolling & Drilling',
-    seoTitle: 'Plate, Pipe & Cone Rolling Services in Sharjah | JAH Steel',
+    seoTitle: 'Plate & Pipe Rolling and Bending in Sharjah | JAH Steel',
     metaDescription:
-      'Plate and pipe rolling, bending and CNC drilling in Sharjah, plus eccentric and concentric cones and reducers rolled to your drawing. Quote in 24 hours.',
+      'Plate and pipe rolling, bending and CNC drilling in our Sharjah workshop, plus cones and reducers supplied through a specialist partner. Quote in 24 hours.',
     h1: 'Plate Bending, Rolling & Drilling Services in Sharjah',
     label: 'Machining capabilities',
     desc: 'Equipped with CNC laser cutting, press brake, plate rolling, band saw cutting, MIG welding, ARC welding, and supporting fabrication equipment, we ensure precision, efficiency, and consistent quality in every project.',

@@ -20,6 +20,7 @@ const Contact = lazy(() => import('./pages/Contact'))
 const DubaiSteelFabrication = lazy(() => import('./pages/DubaiSteelFabrication'))
 const ExportSteelFabrication = lazy(() => import('./pages/ExportSteelFabrication'))
 const AbuDhabiSteelErection = lazy(() => import('./pages/AbuDhabiSteelErection'))
+const SharjahSteelFabrication = lazy(() => import('./pages/SharjahSteelFabrication'))
 // const Team = lazy(() => import('./pages/Team'))
 const ServiceDetail = lazy(() => import('./pages/ServiceDetail'))
 const Blogs = lazy(() => import('./pages/Blogs'))
@@ -73,6 +74,7 @@ function App() {
               <Route path="/services/:slug" element={<PageTransition><ServiceDetail /></PageTransition>} />
               <Route path="/contact" element={<PageTransition><Contact /></PageTransition>} />
               <Route path="/facilities" element={<PageTransition><Facilities /></PageTransition>} />
+              <Route path="/steel-fabrication-sharjah" element={<PageTransition><SharjahSteelFabrication /></PageTransition>} />
               <Route path="/steel-fabrication-dubai" element={<PageTransition><DubaiSteelFabrication /></PageTransition>} />
               <Route path="/steel-fabrication-export" element={<PageTransition><ExportSteelFabrication /></PageTransition>} />
               <Route path="/steel-structure-erection-abu-dhabi" element={<PageTransition><AbuDhabiSteelErection /></PageTransition>} />
