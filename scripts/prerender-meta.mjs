@@ -85,10 +85,14 @@ const NAV = [
 const link = (href, text) => `<a href="${esc(href)}">${esc(text)}</a>`
 const list = (items) => (items.length ? `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>` : '')
 
-// Minimal styling in the site's colours, only for the moment before the app
-// loads (or for anyone without JavaScript).
+// Minimal styling in the site's colours, for anyone without JavaScript.
+// With JavaScript the text stays in the HTML for crawlers but is kept
+// invisible, so visitors don't see a flash of unstyled text before the app
+// replaces it. If the app hasn't loaded after 4s it fades in as a fallback.
 const STYLE =
-  '<style>#prerender{font:16px/1.6 system-ui,sans-serif;color:#d6dade;background:#1a1d20;max-width:860px;margin:0 auto;padding:24px}#prerender a{color:#f26b1d}#prerender nav a{margin-right:16px}#prerender h1{font-size:2rem;line-height:1.2;color:#fff}</style>'
+  '<script>document.documentElement.classList.add("js")</script>' +
+  '<style>#prerender{font:16px/1.6 system-ui,sans-serif;color:#d6dade;background:#1a1d20;max-width:860px;margin:0 auto;padding:24px}#prerender a{color:#f26b1d}#prerender nav a{margin-right:16px}#prerender h1{font-size:2rem;line-height:1.2;color:#fff}' +
+  '.js #prerender{opacity:0;animation:prerender-reveal .3s 4s forwards}@keyframes prerender-reveal{to{opacity:1}}</style>'
 
 function bodyFor(main) {
   const nav = `<nav aria-label="Main">${NAV.map(([href, text]) => link(href, text)).join(' ')}</nav>`
