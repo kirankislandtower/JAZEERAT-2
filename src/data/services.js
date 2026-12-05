@@ -402,7 +402,15 @@ export const SERVICES = [
     standards: 'AESS Custom Guidelines / AWS D1.1',
     details: [
       { heading: 'The kind of custom steelwork we build', body: 'Our custom work includes architectural steel staircases, handrails and balcony railings, access platforms and catwalks, cage ladders, canopies, roof trusses, loading platforms, cladding support structures and filter housings. Each piece is made to the client drawing, not picked from a catalogue.' },
-      { heading: 'Generator skids and heavy steel skid platforms', body: 'We fabricate generator, pump and filter skids as a full system, not just a base frame: the structural skid base, lifting lugs, drip trays, fuel tanks, access platforms and handrails, built to your drawing as one unit. Our largest skids measure 10 m × 6 m. Lifting points are tested by a third party before dispatch, and skids are painted in our workshop so they arrive ready to set in place.' },
+      { heading: 'Generator skids and heavy steel skid platforms', body: 'We fabricate generator, pump and filter skids as a full system, not just a base frame: the structural skid base, lifting lugs, drip trays, fuel tanks, access platforms and handrails, built to your drawing as one unit. Our largest skids measure 10 m × 6 m. Lifting points are tested by a third party before dispatch, and skids are painted in our workshop so they arrive ready to set in place.',
+        image: {
+          src: '/assets/generator-skid-illustration.svg',
+          alt: 'Illustration of a typical generator skid: structural base frame, base fuel tank, drip tray, third-party tested lifting lugs, and access platform with handrail, up to 10 m by 6 m',
+          caption: 'Illustration: typical generator skid layout. The generator set itself is supplied by the client or OEM.',
+          width: 1200,
+          height: 680,
+        },
+      },
       { heading: 'From design to installation', body: 'Our design and detailing team models the piece, the workshop fabricates and finishes it, and our own site team installs it. The site team can also produce mock-ups on site, which helps architects and clients approve a detail before the full quantity is made.' },
     ],
     faqs: [

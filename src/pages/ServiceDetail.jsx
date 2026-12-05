@@ -189,6 +189,21 @@ export default function ServiceDetail() {
                   {d.heading}
                 </h2>
                 <p className="mt-4 text-steel text-base leading-relaxed">{d.body}</p>
+                {d.image && (
+                  <figure className="mt-6 border border-panel-line">
+                    <img
+                      src={d.image.src}
+                      alt={d.image.alt}
+                      width={d.image.width}
+                      height={d.image.height}
+                      loading="lazy"
+                      className="w-full h-auto block"
+                    />
+                    <figcaption className="px-4 py-3 border-t border-panel-line text-xs font-mono uppercase tracking-widest text-steel">
+                      {d.image.caption}
+                    </figcaption>
+                  </figure>
+                )}
               </div>
             ))}
 

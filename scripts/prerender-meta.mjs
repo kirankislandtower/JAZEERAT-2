@@ -246,7 +246,17 @@ const routes = [
       main:
         `<h1>${esc(s.h1 || s.title)}</h1><p>${esc(s.intro || s.desc)}</p>` +
         section('Capabilities', list((s.capabilities || []).map(esc))) +
-        (s.details || []).map((d) => section(d.heading, `<p>${esc(d.body)}</p>`)).join('') +
+        (s.details || [])
+          .map((d) =>
+            section(
+              d.heading,
+              `<p>${esc(d.body)}</p>` +
+                (d.image
+                  ? `<figure><img src="${esc(d.image.src)}" alt="${esc(d.image.alt)}" width="${d.image.width}" height="${d.image.height}" loading="lazy" style="max-width:100%;height:auto"><figcaption>${esc(d.image.caption)}</figcaption></figure>`
+                  : ''),
+            ),
+          )
+          .join('') +
         section('Frequently asked questions', (s.faqs || []).map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')) +
         section('Related services', list(related)) +
         section('Recent projects', list(projects.map((p) => `${link(`/projects/${p.slug}`, p.title)}, ${esc(p.location)}`))),
