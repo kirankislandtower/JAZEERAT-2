@@ -360,7 +360,7 @@ const llms = [
   ...SERVICES.map((s) => `- [${s.title}](${SITE_URL}/services/${s.slug}): ${s.metaDescription}`),
   '',
   '## Areas served',
-  ...['/steel-fabrication-dubai', '/steel-structure-erection-abu-dhabi', '/steel-fabrication-export'].map(
+  ...['/steel-fabrication-sharjah', '/steel-fabrication-dubai', '/steel-structure-erection-abu-dhabi', '/steel-fabrication-export'].map(
     (p) => `- [${PAGE_SEO[p].h1}](${SITE_URL}${p}): ${PAGE_SEO[p].description}`,
   ),
   '',

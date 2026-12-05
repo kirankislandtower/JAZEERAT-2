@@ -70,6 +70,68 @@ export const LANDING_PAGES = {
     },
   },
 
+  '/steel-fabrication-sharjah': {
+    intro:
+      'Jazeerat Al Hadeed is a steel fabrication company with its own 7,000 m² workshop in Al Sajaa Industrial Area, Sharjah. We cut, roll, weld, finish and erect structural and custom steel for contractors, developers and consultants in Sharjah and across the UAE.',
+    about: {
+      heading: 'A steel fabrication workshop in Sharjah',
+      paragraphs: [
+        'Everything we fabricate is made on our own shop floor in Al Sajaa. Design, Tekla detailing, CNC cutting, rolling, fabrication, welding and finishing happen under one roof, so drawings go straight to the machines and one team stays responsible from the first shop drawing to dispatch.',
+        'The workshop is laid out so every station feeds the next: members are cut from Tekla NC files, assembled in heavy-lift bays, welded by third-party certified 6G welders, then blasted and painted before they leave the building. Clients are welcome to visit the workshop and see our processes first-hand.',
+        `We are part of ${ISLAND_TOWER}, with more than 30 years of steel fabrication experience behind us.`,
+      ],
+      addresses: [
+        ['Workshop', 'Al Sajaa Industrial Area, Sharjah, UAE'],
+        ['Head Office', 'Damascus Street, Al Qusais, Dubai, UAE'],
+      ],
+    },
+    list: {
+      heading: 'What we fabricate in Sharjah',
+      items: [
+        'Structural steel frames, trusses, columns and beams',
+        'Pre-engineered buildings, warehouses and factories',
+        'CNC laser and plasma cut plates, gussets and base plates',
+        'Rolled and bent plates and pipes, drilled to drawing',
+        'Storage tanks, silos and pressure vessels',
+        'Loading platforms, MEP platforms, staircases and handrails',
+        'Pipe support steel for district cooling plants',
+        'Sheet metal works and general machining',
+      ],
+    },
+    process: {
+      heading: 'Inside our Sharjah workshop',
+      items: [
+        { title: 'Detail', desc: 'Our in-house team details the steel in Tekla Structures and AutoCAD, and shop drawings are approved before cutting starts.' },
+        { title: 'Cut and form', desc: 'Plates are cut on CNC fiber laser and plasma machines, then rolled, bent, drilled or machined as the drawing requires.' },
+        { title: 'Fabricate and weld', desc: 'Members are assembled in heavy-lift bays and welded by third-party certified 6G welders, with critical welds tested.' },
+        { title: 'Finish and dispatch', desc: 'Steel is sandblasted and painted in the workshop, then delivered to site and erected by our own crews.' },
+      ],
+    },
+    servicesHeading: 'Our steel fabrication services in Sharjah',
+    reasons: {
+      heading: 'Why Sharjah contractors work with us',
+      items: [
+        { title: 'Our own workshop', desc: 'A 7,000 m² shop floor in Al Sajaa Industrial Area, so your steel is made by us, not passed to a subcontractor.' },
+        { title: 'One team, drawing to erection', desc: 'Design, detailing, fabrication, finishing and on-site erection are handled by one company, with one point of contact.' },
+        { title: 'Cutting and rolling in house', desc: 'CNC laser and plasma cutting, plate rolling, bending, drilling and machining all happen on the same shop floor.' },
+        { title: 'Certified quality', desc: 'Our quality and environmental management systems are certified to ISO 9001:2015 and ISO 14001:2015.' },
+        { title: 'Certified welders', desc: 'Our welders are third-party certified to 6G and are capable of argon, TIG and MIG welding.' },
+        { title: 'Quotes in 24 hours', desc: 'Send us your drawings or specifications and we typically return a quote within 24 hours.' },
+      ],
+    },
+    faqs: {
+      heading: 'Steel fabrication in Sharjah: FAQs',
+      items: [
+        { q: 'Where is your workshop in Sharjah?', a: 'Our 7,000 m² fabrication workshop is in Al Sajaa Industrial Area, Sharjah. Our head office is on Damascus Street in Al Qusais, Dubai.' },
+        { q: 'Can I visit the workshop?', a: 'Yes. Clients are welcome to visit the workshop in Al Sajaa and see our processes first-hand. Contact us to arrange a visit.' },
+        { q: 'Do you offer laser cutting and plate rolling in Sharjah?', a: 'Yes. We cut mild steel plate on CNC fiber laser and CNC plasma machines, and roll, bend and drill plates and pipes in the same workshop. We also take cutting and marking work on demand from your drawings or DXF files.' },
+        { q: 'Do you install steel on site?', a: 'Yes. Our own erection and installation team installs the steel we fabricate in Sharjah, Dubai, Abu Dhabi and across the UAE, including crane lifting, bolting and site welding.' },
+        { q: 'Which steel fabrication services do you offer in Sharjah?', a: `All ${SERVICES.length} of our services: ${SERVICES.map((s) => s.title).join(', ')}.` },
+        { q: 'How quickly can I get a quote?', a: 'Send us your drawings or specifications and we typically return a quote within 24 hours.' },
+      ],
+    },
+  },
+
   '/steel-structure-erection-abu-dhabi': {
     intro:
       'Jazeerat Al Hadeed fabricates structural steel in its own workshop in Al Sajaa Industrial Area, Sharjah, delivers it to site in Abu Dhabi phase by phase, and erects it with its own installation teams. One company stays responsible from the first drawing to the final plumb survey.',
