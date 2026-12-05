@@ -8,6 +8,7 @@ import SEO from '../components/SEO'
 import VideoHero from '../components/VideoHero'
 import Cutline from '../components/Cutline'
 import SectionLabel from '../components/SectionLabel'
+import RecentProjects from '../components/RecentProjects'
 import { SERVICES_BY_SLUG, SERVICE_SLUG_ALIASES } from '../data/services'
 import { SITE_URL } from '../data/seo'
 import { serviceSchemas } from '../data/schema'
@@ -219,6 +220,8 @@ export default function ServiceDetail() {
                 ))}
               </div>
             </div>
+
+            <RecentProjects />
 
             <div className="border border-panel-line bg-graphite-light p-8 flex flex-col sm:flex-row items-center justify-between gap-6 mt-6">
               <div>
