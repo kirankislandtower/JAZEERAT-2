@@ -93,6 +93,7 @@ export const LANDING_PAGES = {
         'CNC laser and plasma cut plates, gussets and base plates',
         'Rolled and bent plates and pipes, drilled to drawing',
         'Storage tanks, silos and pressure vessels',
+        'Generator, pump and filter skids up to 10 m × 6 m',
         'Loading platforms, MEP platforms, staircases and handrails',
         'Pipe support steel for district cooling plants',
         'Sheet metal works and general machining',
