@@ -73,6 +73,30 @@ export const PAGE_SEO = {
     h1: 'Steel Fabrication Export from the UAE',
     image: '/assets/assetsJazeerat/mild-steel-fabrication-works.webp',
   },
+  '/steel-fabrication-export-africa': {
+    title: 'Steel Fabrication Export to Africa | JAH Steel',
+    description:
+      'Structural steel, PEB buildings, tanks and skids fabricated in Sharjah for projects in Africa, shipped by routes that avoid the Strait of Hormuz. Quote in 24h.',
+    h1: 'Steel Fabrication Export to Africa',
+    image: '/assets/export/export-route-africa-og.webp',
+    parent: '/steel-fabrication-export',
+  },
+  '/steel-fabrication-export-usa': {
+    title: 'Structural Steel Fabrication Export to the USA | JAH Steel',
+    description:
+      'Structural steel fabricated in Sharjah for US projects: AISC 360-16 design, AWS D1.1 welding, SSPC-SP10 blasting and ASTM A123 galvanizing. Quote in 24h.',
+    h1: 'Structural Steel Fabrication Export to the USA',
+    image: '/assets/export/export-route-usa-og.webp',
+    parent: '/steel-fabrication-export',
+  },
+  '/steel-fabrication-export-europe': {
+    title: 'Steel Fabrication Export to Europe | JAH Steel',
+    description:
+      'Structural and custom steel fabricated in Sharjah for European projects, detailed to BS EN 1090-2 with ISO 12944 coatings. ISO 9001 certified. Quote in 24h.',
+    h1: 'Steel Fabrication Export to Europe',
+    image: '/assets/export/export-route-europe-og.webp',
+    parent: '/steel-fabrication-export',
+  },
   '/steel-fabrication-sharjah': {
     title: 'Steel Fabrication Company in Sharjah | JAH Steel',
     description:

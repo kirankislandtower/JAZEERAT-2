@@ -19,6 +19,9 @@ const ProjectDetail = lazy(() => import('./pages/ProjectDetail'))
 const Contact = lazy(() => import('./pages/Contact'))
 const DubaiSteelFabrication = lazy(() => import('./pages/DubaiSteelFabrication'))
 const ExportSteelFabrication = lazy(() => import('./pages/ExportSteelFabrication'))
+const ExportAfrica = lazy(() => import('./pages/ExportAfrica'))
+const ExportUSA = lazy(() => import('./pages/ExportUSA'))
+const ExportEurope = lazy(() => import('./pages/ExportEurope'))
 const AbuDhabiSteelErection = lazy(() => import('./pages/AbuDhabiSteelErection'))
 const SharjahSteelFabrication = lazy(() => import('./pages/SharjahSteelFabrication'))
 // const Team = lazy(() => import('./pages/Team'))
@@ -77,6 +80,9 @@ function App() {
               <Route path="/steel-fabrication-sharjah" element={<PageTransition><SharjahSteelFabrication /></PageTransition>} />
               <Route path="/steel-fabrication-dubai" element={<PageTransition><DubaiSteelFabrication /></PageTransition>} />
               <Route path="/steel-fabrication-export" element={<PageTransition><ExportSteelFabrication /></PageTransition>} />
+              <Route path="/steel-fabrication-export-africa" element={<PageTransition><ExportAfrica /></PageTransition>} />
+              <Route path="/steel-fabrication-export-usa" element={<PageTransition><ExportUSA /></PageTransition>} />
+              <Route path="/steel-fabrication-export-europe" element={<PageTransition><ExportEurope /></PageTransition>} />
               <Route path="/steel-structure-erection-abu-dhabi" element={<PageTransition><AbuDhabiSteelErection /></PageTransition>} />
               <Route path="/projects" element={<PageTransition><Projects /></PageTransition>} />
               <Route path="/projects/:slug" element={<PageTransition><ProjectDetail /></PageTransition>} />

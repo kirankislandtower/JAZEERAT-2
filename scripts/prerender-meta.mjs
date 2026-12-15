@@ -162,7 +162,8 @@ const day = (d) => new Date(d).toISOString().slice(0, 10)
 // Full body for the location / market landing pages, from the same data the
 // React pages render, so crawlers see the whole page and not just the H1.
 function landingMain(page) {
-  const cards = (items) => items.map((r) => `<h3>${esc(r.title)}</h3><p>${esc(r.desc)}</p>`).join('')
+  const cards = (items) =>
+    items.map((r) => `<h3>${r.to ? link(r.to, r.title) : esc(r.title)}</h3><p>${esc(r.desc)}</p>`).join('')
   return (
     `<p>${esc(page.intro)}</p>` +
     section(
@@ -172,11 +173,18 @@ function landingMain(page) {
     ) +
     (page.list ? section(page.list.heading, list(page.list.items.map(esc))) : '') +
     (page.markets ? section(page.markets.heading, cards(page.markets.items)) : '') +
+    (page.route
+      ? section(
+          page.route.heading,
+          `<figure><img src="${esc(page.route.image)}" alt="${esc(page.route.alt)}" width="1600" height="900"><figcaption>${esc(page.route.caption)}</figcaption></figure>`,
+        )
+      : '') +
     (page.process ? section(page.process.heading, cards(page.process.items)) : '') +
     (page.servicesHeading
       ? section(page.servicesHeading, list(SERVICES.map((s) => `${link(`/services/${s.slug}`, s.title)}: ${esc(s.metaDescription)}`)))
       : '') +
     section(page.reasons.heading, cards(page.reasons.items)) +
+    (page.related ? section(page.related.heading, cards(page.related.items)) : '') +
     section(page.faqs.heading, page.faqs.items.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join(''))
   )
 }
@@ -220,7 +228,13 @@ const routes = [
     description: s.description,
     image: absolute(s.image) || DEFAULT_IMAGE,
     schemas: [
-      ...(path === '/' ? [] : [breadcrumbSchema([['Home', '/'], [s.h1 || s.title, path]])]),
+      ...(path === '/' ? [] : [
+            breadcrumbSchema([
+              ['Home', '/'],
+              ...(s.parent ? [[PAGE_SEO[s.parent].h1 || PAGE_SEO[s.parent].title, s.parent]] : []),
+              [s.h1 || s.title, path],
+            ]),
+          ]),
       ...(LANDING_PAGES[path] ? [faqSchema(LANDING_PAGES[path].faqs.items)] : []),
     ],
     main: LANDING_PAGES[path]
@@ -370,7 +384,7 @@ const llms = [
   ...SERVICES.map((s) => `- [${s.title}](${SITE_URL}/services/${s.slug}): ${s.metaDescription}`),
   '',
   '## Areas served',
-  ...['/steel-fabrication-sharjah', '/steel-fabrication-dubai', '/steel-structure-erection-abu-dhabi', '/steel-fabrication-export'].map(
+  ...['/steel-fabrication-sharjah', '/steel-fabrication-dubai', '/steel-structure-erection-abu-dhabi', '/steel-fabrication-export', '/steel-fabrication-export-usa', '/steel-fabrication-export-africa', '/steel-fabrication-export-europe'].map(
     (p) => `- [${PAGE_SEO[p].h1}](${SITE_URL}${p}): ${PAGE_SEO[p].description}`,
   ),
   '',

@@ -14,7 +14,7 @@ import { LANDING_PAGES, ISLAND_TOWER, TRUST_POINTS, faqSchema } from '../data/la
 
 // Shared layout for the location / market landing pages
 // (/steel-fabrication-sharjah, /steel-fabrication-dubai, /steel-structure-erection-abu-dhabi,
-// /steel-fabrication-export). All copy lives in src/data/landingPages.js so
+// /steel-fabrication-export and the export region pages). All copy lives in src/data/landingPages.js so
 // the prerendered HTML (scripts/prerender-meta.mjs) carries the same text.
 
 const fadeUp = {
@@ -123,7 +123,7 @@ export default function LandingPage({ path, pageKey, label, heroLine1, heroLine2
       <section className="py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-12">
           <div>
-            <SplitHeading text={page.about.heading} accentWords={path === '/steel-fabrication-export' ? 2 : 3} />
+            <SplitHeading text={page.about.heading} accentWords={page.about.accentWords ?? 3} />
             {page.about.paragraphs.map((p, i) => (
               <p key={i} className={`${i === 0 ? 'mt-6' : 'mt-4'} text-steel text-base leading-relaxed`}>
                 <GroupText text={p} />
@@ -147,7 +147,7 @@ export default function LandingPage({ path, pageKey, label, heroLine1, heroLine2
           <div>
             {page.list && (
               <>
-                <SplitHeading text={page.list.heading} />
+                <SplitHeading text={page.list.heading} accentWords={page.list.accentWords ?? 2} />
                 <ul className="mt-6 space-y-3 text-sm text-steel">
                   {page.list.items.map((item) => (
                     <li key={item} className="flex items-start gap-3">
@@ -163,10 +163,18 @@ export default function LandingPage({ path, pageKey, label, heroLine1, heroLine2
                 <SplitHeading text={page.markets.heading} accentWords={1} />
                 <div className="mt-6 grid sm:grid-cols-2 gap-px bg-panel-line border border-panel-line">
                   {page.markets.items.map((m) => (
-                    <div key={m.title} className="bg-graphite p-6">
-                      <h3 className="font-display uppercase text-lg text-steel-light">{m.title}</h3>
-                      <p className="mt-2 text-sm text-steel leading-relaxed">{m.desc}</p>
-                    </div>
+                    m.to ? (
+                      <NavLink key={m.title} to={m.to} className="bg-graphite p-6 hover:bg-panel transition-colors group block">
+                        <h3 className="font-display uppercase text-lg text-steel-light group-hover:text-white transition-colors">{m.title}</h3>
+                        <p className="mt-2 text-sm text-steel leading-relaxed">{m.desc}</p>
+                        <p className="mt-3 font-mono text-[10px] text-steel-light uppercase tracking-widest">Details →</p>
+                      </NavLink>
+                    ) : (
+                      <div key={m.title} className="bg-graphite p-6">
+                        <h3 className="font-display uppercase text-lg text-steel-light">{m.title}</h3>
+                        <p className="mt-2 text-sm text-steel leading-relaxed">{m.desc}</p>
+                      </div>
+                    )
                   ))}
                 </div>
               </>
@@ -175,10 +183,35 @@ export default function LandingPage({ path, pageKey, label, heroLine1, heroLine2
         </div>
       </section>
 
+      {page.route && (
+        <section className="pb-20 lg:pb-28">
+          <div className="max-w-7xl mx-auto px-6 lg:px-10">
+            <SplitHeading text={page.route.heading} accentWords={page.route.accentWords ?? 2} />
+            <motion.figure
+              initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-80px' }} variants={fadeUp}
+              className="mt-8 border border-panel-line bg-panel"
+            >
+              <img
+                src={page.route.image}
+                alt={page.route.alt}
+                width="1600"
+                height="900"
+                loading="lazy"
+                decoding="async"
+                className="block w-full h-auto"
+              />
+              <figcaption className="border-t border-panel-line px-6 py-4 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest text-steel">
+                {page.route.caption}
+              </figcaption>
+            </motion.figure>
+          </div>
+        </section>
+      )}
+
       {page.process && (
         <section className="pb-20 lg:pb-28">
           <div className="max-w-7xl mx-auto px-6 lg:px-10">
-            <SplitHeading text={page.process.heading} accentWords={2} />
+            <SplitHeading text={page.process.heading} accentWords={page.process.accentWords ?? 2} />
             <CardGrid items={page.process.items.map((s, i) => ({ ...s, title: `${String(i + 1).padStart(2, '0')} · ${s.title}` }))} cols="lg:grid-cols-4" pad="p-7" titleSize="text-lg" />
           </div>
         </section>
@@ -203,10 +236,27 @@ export default function LandingPage({ path, pageKey, label, heroLine1, heroLine2
 
       <section className="pb-20 lg:pb-28">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
-          <SplitHeading text={page.reasons.heading} accentWords={path === '/steel-fabrication-export' ? 2 : 3} />
+          <SplitHeading text={page.reasons.heading} accentWords={page.reasons.accentWords ?? 3} />
           <CardGrid items={page.reasons.items} />
         </div>
       </section>
+
+      {page.related && (
+        <section className="pb-20 lg:pb-28">
+          <div className="max-w-7xl mx-auto px-6 lg:px-10">
+            <SplitHeading text={page.related.heading} accentWords={page.related.accentWords ?? 2} />
+            <div className="mt-8 grid sm:grid-cols-3 gap-px bg-panel-line border border-panel-line">
+              {page.related.items.map((m) => (
+                <NavLink key={m.to} to={m.to} className="bg-graphite p-7 hover:bg-panel transition-colors group block">
+                  <h3 className="font-display uppercase text-lg text-steel-light group-hover:text-white transition-colors">{m.title}</h3>
+                  <p className="mt-3 text-sm text-steel leading-relaxed">{m.desc}</p>
+                  <p className="mt-4 font-mono text-[10px] text-steel-light uppercase tracking-widest">Details →</p>
+                </NavLink>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="pb-20 lg:pb-28">
         <div className="max-w-4xl mx-auto px-6 lg:px-10">
