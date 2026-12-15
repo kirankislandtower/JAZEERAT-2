@@ -9,7 +9,7 @@ export const LOCAL_BLOGS = [
     category: 'Fabrication Guides',
     read_time: '6 min read',
     created_at: '2026-12-16T06:00:00Z',
-    image_url: '/assets/export/export-route-usa-og.webp',
+    image_url: '/assets/blog/import-fabricated-structural-steel-usa.webp',
     content: `
 <p>You can <strong>import fabricated structural steel to the USA</strong> from an overseas fabricator, but the cheapest-looking quote is rarely the real cost. Before you award, confirm three things: that your project allows foreign steel at all, what Section 232 tariff applies to the steel when it lands, and that the fabricator works to the US codes your engineer has specified. Get those right and an overseas steel package can be planned like any other.</p>
 
@@ -91,7 +91,7 @@ export const LOCAL_BLOGS = [
     category: 'Technical Insights',
     read_time: '6 min read',
     created_at: '2026-12-23T06:00:00Z',
-    image_url: '/assets/export/export-route-africa-og.webp',
+    image_url: '/assets/blog/steel-structures-africa-uae-fabricator-guide.webp',
     content: `
 <p>Buying a <strong>steel structure for a project in Africa</strong> from a UAE fabricator works well when the package is planned for export from the first drawing. The steel has to be designed for local site conditions, detailed so it fits the chosen shipping method, protected for the voyage, and sent with the paperwork the destination country needs. This guide covers each step and what to agree with your fabricator before you place an order.</p>
 
