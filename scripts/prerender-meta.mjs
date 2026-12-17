@@ -159,6 +159,27 @@ const projects = dbProjects.map((p) => ({ ...p, slug: slugify(p.title) }))
 const fmtDate = (d) => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
 const day = (d) => new Date(d).toISOString().slice(0, 10)
 
+// Sitemap lastmod. Fixed dates (not the build date) so search engines can trust
+// them: bump PAGES_UPDATED when the copy in src/data/seo.js, landingPages.js or
+// staticBodies.js changes, and SERVICES_UPDATED when src/data/services.js changes.
+// Pages that list blogs or projects also move when a newer one is published.
+const PAGES_UPDATED = '2026-12-15'
+const SERVICES_UPDATED = '2026-12-05'
+const latest = (...dates) =>
+  dates
+    .filter((d) => d && !Number.isNaN(new Date(d).getTime()))
+    .map(day)
+    .sort()
+    .pop()
+const newestBlog = blogs[0]?.created_at
+const newestProject = latest(...projects.map((p) => p.created_at))
+const pageLastmod = (path) =>
+  path === '/' || path === '/blogs'
+    ? latest(PAGES_UPDATED, newestBlog)
+    : path === '/projects' || path === '/services'
+      ? latest(PAGES_UPDATED, newestProject)
+      : PAGES_UPDATED
+
 // Full body for the location / market landing pages, from the same data the
 // React pages render, so crawlers see the whole page and not just the H1.
 function landingMain(page) {
@@ -244,7 +265,7 @@ const routes = [
         : `<h1>${esc(s.h1 || s.title)}</h1><p>${esc(s.description)}</p>${staticExtras[path]?.() || ''}`,
     priority: path === '/' ? '1.0' : '0.8',
     changefreq: path === '/blogs' || path === '/' ? 'weekly' : 'monthly',
-    lastmod: path === '/blogs' || path === '/' ? blogs[0] && day(blogs[0].created_at) : undefined,
+    lastmod: pageLastmod(path),
   })),
   ...SERVICES.map((s) => {
     const related = (s.related || [])
@@ -276,6 +297,7 @@ const routes = [
         section('Recent projects', list(projects.map((p) => `${link(`/projects/${p.slug}`, p.title)}, ${esc(p.location)}`))),
       priority: '0.8',
       changefreq: 'monthly',
+      lastmod: latest(SERVICES_UPDATED, newestProject),
     }
   }),
   ...blogs.map((b) => {
@@ -317,6 +339,7 @@ const routes = [
         section('Related services', list(SERVICES.slice(0, 6).map((x) => link(`/services/${x.slug}`, x.title)))),
       priority: '0.6',
       changefreq: 'monthly',
+      lastmod: latest(p.created_at) || PAGES_UPDATED,
     }
   }),
 ]
